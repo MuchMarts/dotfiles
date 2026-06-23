@@ -1,0 +1,11 @@
+# ZSH
+export HISTFILE="$XDG_STATE_HOME"/zsh/history
+
+# Bash
+export HISTFILE="${XDG_STATE_HOME}"/bash/history
+
+# Cuda
+export CUDA_CACHE_PATH="$XDG_CACHE_HOME"/nv
+
+# GTK
+export GTK2_RC_FILES="$XDG_CONFIG_HOME"/gtk-2.0/gtkrc
